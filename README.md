@@ -7,7 +7,7 @@
 ###
 
 <p align="center">
-  <img src="https://gifdb.com/images/high/cat-on-computer-typing-aaaa-i6bpsfmysda8ht4k.gif" alt="Gato digitando no computador" width="400" />
+  <img src="https://gifdb.com/images/high/man-and-woman-hugging-in-front-of-blue-background-jy1vkpik1a87vqb8.gif" alt="Homem e mulher se abraçando" width="400" />
 </p>
 
 ###
