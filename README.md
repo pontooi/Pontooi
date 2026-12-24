@@ -1,9 +1,19 @@
-<div align="both">
+![](https://komarev.com/ghpvc/?username=your-github-username&color=green)
 
-# Luiz Davy 🖥️
+<br clear="center">
 
-![](https://komarev.com/ghpvc/?username=Pontooi&color=blueviolet)
+<h1 data-importer="text" align="left">Luiz Davy 🖥️</h1>
 
-### Estudante em Desenvolvimento de Sistemas
+###
 
-</div>
+<br clear="both">
+
+<h2 data-importer="text" align="center">Estudante em Desenvolvimento de SIstemas</h2>
+
+###
+
+<br clear="both">
+
+<h4 data-importer="text" align="center">Estudante em Desenvolvimento de SIstemas</h4>
+
+###
