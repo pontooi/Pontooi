@@ -6,7 +6,6 @@
   <img src="https://gitviews.com" alt="Profile views" />
 </div>
 
-
 ###
 
 <br clear="both">
