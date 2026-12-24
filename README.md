@@ -1,8 +1,8 @@
-<div align="center">
+<div align="both">
 
 # Luiz Davy 🖥️
 
-![](https://komarev.com/ghpvc/?username=Pontooi&color=green)
+![](https://komarev.com/ghpvc/?username=Pontooi&color=blueviolet)
 
 ### Estudante em Desenvolvimento de Sistemas
 
