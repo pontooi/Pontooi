@@ -2,7 +2,7 @@
 
 # Luiz Davy 🖥️
 
-<img src="https://gitviews.com" alt="Profile views" />
+![](https://komarev.com)
 
 ### Estudante em Desenvolvimento de Sistemas
 
