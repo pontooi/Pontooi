@@ -1,8 +1,8 @@
 ![](https://komarev.com/ghpvc/?username=Pontooi&color=green)
 
-<br clear="center">
+<br clear="both">
 
-<h1 data-importer="text" align="left">Luiz Davy 🖥️</h1>
+<h1 data-importer="text" align="center">Luiz Davy 🖥️</h1>
 
 ###
 
