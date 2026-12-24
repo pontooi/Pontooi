@@ -3,7 +3,7 @@
 <h1 data-importer="text" align="center">Luiz Davy 🖥️</h1>
 
 <div align="center">
-  <img src="https://Pontooi" alt="Profile views" />
+  <img src="https://arturio.dev" alt="Profile views" />
 </div>
 
 ###
