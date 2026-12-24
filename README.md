@@ -3,8 +3,9 @@
 <h1 data-importer="text" align="center">Luiz Davy 🖥️</h1>
 
 <div align="center">
-  <img src="https://komarev.com" alt="Profile views" />
+  <img src="https://gitviews.com" alt="Profile views" />
 </div>
+
 
 ###
 
