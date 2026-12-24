@@ -2,18 +2,16 @@
 
 <br clear="both">
 
-<h1 data-importer="text" align="center">Luiz Davy 🖥️</h1>
+<h1 align="center">Luiz Davy 🖥️</h1>
 
 ###
 
-<br clear="both">
-
-<h2 data-importer="text" align="center">Estudante em Desenvolvimento de SIstemas</h2>
+<p align="center">
+  <img src="https://gifdb.com/images/high/cat-on-computer-typing-aaaa-i6bpsfmysda8ht4k.gif" alt="Gato digitando no computador" width="400" />
+</p>
 
 ###
 
-<br clear="both">
-
-<h4 data-importer="text" align="center">Estudante em Desenvolvimento de SIstemas</h4>
+<h2 align="center">Estudante em Desenvolvimento de Sistemas</h2>
 
 ###
