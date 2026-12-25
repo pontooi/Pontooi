@@ -73,3 +73,13 @@
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
   </a>
 </p>
+
+###
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pontooi/Pontooi/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pontooi/Pontooi/output/github-snake.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/Pontooi/Pontooi/output/github-snake.svg" />
+  </picture>
+</p>
